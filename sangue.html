@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="stel.css">
+    <link rel="icon" href="Borcelle.png">
+  
+    <title>Ordo Realitas &bull; Rituais Tattoo</title>
+</head>
+<body>
+    <header>
+        <h2>Ordo Realitas</h2>
+         <details class="menu">
+                <summary>
+                    <span class="icone" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </span>
+                </summary>
+                <nav aria-label="NAVEGAÇÂO principal">
+                    <a href="index.html">inicio</a>
+                    <label><input type="checkbox" id="escuro">Modo Ocultista</label>
+
+                </nav>
+            </details>
+       
+    </header>
+
+<br>
+    <main id="inicio">
+        <section class="capaC">
+            <div class="chamada">
+                <small>Grimório de Sangue</small>
+                <h1>Catalogo de <em>Sangue</em></h1>
+                <a href="#catalogo" class="botao">Explorar Rituais</a>
+            </div>
+            <div class="foto-ritual">
+                <img src="Sangue.png" alt="Emblema Ordo Realitas">
+            </div>
+        </section>
+<br>
+<br>
+
+        <section id="catalogo">
+             <div class="cabecalho-secao">
+                <div class="titulo-grupo">
+                    
+                    <h2>Grimório de Tatuagens: Conhecimento</h2>
+                </div>
+                <a href="index.html" class="link-catalogo conhecimento">
+                    <span>Voltar a pagina inicial</span>
+                    <span class="seta" aria-hidden="true">&rarr;</span>
+                </a>
+            </div>
+            <div id="conhecimento">
+
+                <article class="articleS"><!--card 01-->
+                    <div class="foto-ritual3">
+                        <img src="armadura de sangue.png" alt="Símbolo armadura de sangue">
+                    </div>
+                    <small>Ritual de Sangue &bull; 1º Círculo</small>
+                    <h3>Armadura de Sangue</h3>
+                    <button commandfor="armadura" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="armadura" aria-labelledby="titulo-compreensao">
+                        <small>SANGUE &bull; 1º CÍRCULO</small>
+                        <h2 id="titulo-compreensao">Armadura de Sangue</h2>
+                        <p>Armadura de Sangue é um ritual de Sangue  que solidifica o próprio sangue do conjurador como uma carapaça, concedendo +5 na Defesa até o fim da cena.</p>
+                        <button class="botao" commandfor="armadura" command="close">Fechar</button>
+                    </dialog>
+                </article><!--fim card 01-->
+
+
+
+
+
+
+
+
+                <article class="articleS"><!--card 02-->
+                    <div class="foto-ritual3">
+                        <img src="arma artroz.png" alt="Símbolo Arma Atroz">
+                    </div>
+                    <small>Ritual de Sangue &bull; 1º Círculo</small>
+                    <h3>Arma Atroz</h3>
+                    <button commandfor="Arma Atroz" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="Arma Atroz" aria-labelledby="titulo-perturbacao">
+                        <small>CONHECIMENTO &bull; 1º CÍRCULO</small>
+                        <h2 id="titulo-perturbacao">Arma Atroz</h2>
+                        <p>Sangue (1º círculo) que fortalece uma arma ao tocá-la, aumentando precisão e crítico em vez de focar apenas em dados extras de dano.</p>
+                        <button class="botao" commandfor="Arma Atroz" command="close">Fechar</button>
+                    </dialog>
+                </article><!--fim card 02-->
+
+
+
+
+
+
+                <article class="articleS" ><!--card 03-->
+                    <div class="foto-ritual3">
+                        <img src="corpo adptado.png" alt="corpo adaptado">
+                    </div>
+                    <small>Ritual de Sangue &bull; 1º Círculo</small>
+                    <h3>Corpo Adaptado</h3>
+                    <button commandfor="Corpo Adaptado" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="Corpo Adaptado" aria-labelledby="titulo-enfeiticar">
+                        <small>SANGUE &bull; 1º CÍRCULO</small>
+                        <h2 id="titulo-enfeiticar">Corpo Adaptado</h2>
+                        <p>Corpo Adaptado é um ritual de Sangue que modifica a biologia do alvo para fazê-lo sobreviver a ambientes hostis. Com ele, o alvo torna-se imune a calor e frio extremos.</p>
+                        <button class="botao" commandfor="Corpo Adaptado" command="close">Fechar</button>
+                    </dialog>
+                </article><!--fim card 03-->
+
+
+
+
+
+
+               <article class="articleS">
+                    <div class="foto-ritual3">
+                        <img src="odio incontrolavel.png" alt="Símbolo Ódio Incontrolável">
+                    </div>
+                    <small>Ritual de Sangue &bull; 1º Círculo</small>
+                    <h3>Ódio Incontrolável</h3>
+                    <button type="button" commandfor="odio" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="odio" aria-labelledby="titulo-odio">
+                        <small>SANGUE &bull; 1º CÍRCULO</small>
+                        <h2 id="titulo-odio">Ódio Incontrolável</h2>
+                        <p>Desperta uma fúria bestial no alvo, concedendo bônus em ataques corpo a corpo e resistência a dano físico enquanto durar o frenesi.</p>
+                        <button type="button" class="botao" commandfor="odio" command="close">Fechar</button>
+                    </dialog>
+                </article>
+
+
+
+
+
+
+
+
+                <article class="articleS">
+                    <div class="foto-ritual3">
+                        <img src="descarnar.png" alt="Símbolo Descarnar">
+                    </div>
+                    <small>Ritual de Sangue &bull; 2º Círculo</small>
+                    <h3>Descarnar</h3>
+                    <button type="button" commandfor="descarnar" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="descarnar" aria-labelledby="titulo-descarnar">
+                        <small>SANGUE &bull; 2º CÍRCULO</small>
+                        <h2 id="titulo-descarnar">Descarnar</h2>
+                        <p>Lacera a carne do inimigo à distância com garras invisíveis de energia carmesim, provocando hemorragia contínua.</p>
+                        <button type="button" class="botao" commandfor="descarnar" command="close">Fechar</button>
+                    </dialog>
+                </article>
+
+                <article class="articleS">
+                    <div class="foto-ritual3">
+                        <img src="hemofagia.png" alt="Símbolo Hemofagia">
+                    </div>
+                    <small>Ritual de Sangue &bull; 2º Círculo</small>
+                    <h3>Hemofagia</h3>
+                    <button type="button" commandfor="hemofagia" command="show-modal" class="botao">Explorar Ritual</button>
+
+                    <dialog id="hemofagia" aria-labelledby="titulo-hemofagia">
+                        <small>SANGUE &bull; 2º CÍRCULO</small>
+                        <h2 id="titulo-hemofagia">Hemofagia</h2>
+                        <p>Drena a vitalidade do alvo pelo toque e converte o sangue absorvido em cura imediata para os ferimentos do conjurador.</p>
+                        <button type="button" class="botao" commandfor="hemofagia" command="close">Fechar</button>
+                    </dialog>
+                </article>
+                 
+                 
+            </div>
+        </section>
+
+
+
+        <br>
+        <br>
+
+ 
+    </main>
+<br>
+<br>
+    <footer>
+        <b>Ordo Realitas &bull; Rituais Tattoo</b>
+        <button commandfor="sessao" command="show-modal">Agendar Sessão</button>
+    </footer>
+
+    <dialog id="sessao" aria-labelledby="titulo-sessao">
+        <small>AGENDAMENTO SIGILOSO</small>
+        <h2 id="titulo-sessao">Como funciona a sessão?</h2>
+        <p>Atendimento exclusivo para agentes e ocultistas mediante hora marcada. Tinta ritualística esterilizada e traços de alta precisão.</p>
+        <button class="botao" commandfor="sessao" command="close">Fechar</button>
+    </dialog>
+</body>
+</html>
